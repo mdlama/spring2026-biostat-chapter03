@@ -1,0 +1,240 @@
+[
+  {
+    "objectID": "Chapter_3.html#quote-of-the-day",
+    "href": "Chapter_3.html#quote-of-the-day",
+    "title": "Descriptive Statistics",
+    "section": "Quote of the day",
+    "text": "Quote of the day\n\n\n\n\n“While nothing is more uncertain than a single life, nothing is more certain than the average duration of a thousand lives.”\n\n - Elizur Wright"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions",
+    "href": "Chapter_3.html#distributions",
+    "title": "Descriptive Statistics",
+    "section": "Distributions",
+    "text": "Distributions\n\n\nDefinition:The frequency distribution of a variable is the number of occurrences of all values of that variable in the data.\n\n\n\n\n\nDefinition:The relative frequency distribution of a variable is the fraction of occurrences of all values of that variable in the data or population.\n\n\n\nThese definitions apply to both continuous and discrete variables.\nFrequency = Number\nRelative frequency = Fraction (proportion)"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions-1",
+    "href": "Chapter_3.html#distributions-1",
+    "title": "Descriptive Statistics",
+    "section": "Distributions",
+    "text": "Distributions\n\n\nQuestion:What type of plot represents the frequency (relative frequency) distribution for a discrete variable?\n\n\n\n\n\nAnswer:Bar plot\n\n\n\n\n\n\nDefinition: A bar plot uses the height of rectangular bars to display the frequency distribution (or relative frequency distribution) of a categorical variable.\n\n\n\ni.e. height of bars = number or proportion"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---bar-plot",
+    "href": "Chapter_3.html#distributions---bar-plot",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Bar plot",
+    "text": "Distributions - Bar plot\n\n\n\n\n\n\nDeath by tiger"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---bar-plot-1",
+    "href": "Chapter_3.html#distributions---bar-plot-1",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Bar plot",
+    "text": "Distributions - Bar plot\n\n\nQuestion: What type of plot represents the frequency distribution for a continuous variable?\n\n\n\n\n\nAnswer: Histogram (which is still a bar plot, actually)\n\n\n\n\n\n\nDefinition: A histogram for a frequency distribution uses the height of rectangular bars to display the frequency distribution of a numerical variable.\n\n\n\n\n\n\nDefinition: A histogram for a relative frequency distribution uses the area of rectangular bars to display the relative frequency distribution of a numerical variable."
+  },
+  {
+    "objectID": "Chapter_3.html#distributions-2",
+    "href": "Chapter_3.html#distributions-2",
+    "title": "Descriptive Statistics",
+    "section": "Distributions",
+    "text": "Distributions\nThree different histograms that depict the body mass of 228 female sockeye salmon\n\n\n\n\n\n\nQuestion: What’s the explanatory and response variable?\n\n\n\n\n\n\nAnswer: Neither"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions-3",
+    "href": "Chapter_3.html#distributions-3",
+    "title": "Descriptive Statistics",
+    "section": "Distributions",
+    "text": "Distributions\nLoad and show the data:\n\n\n  year   sex oceanAgeYears lengthMm massKg\n1 1996 FALSE             3      513  3.090\n2 1996 FALSE             3      513  2.909\n3 1996 FALSE             3      525  3.056\n4 1996 FALSE             3      501  2.690\n5 1996 FALSE             3      513  2.876\n6 1996 FALSE             3      501  2.978"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---histogram",
+    "href": "Chapter_3.html#distributions---histogram",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Histogram",
+    "text": "Distributions - Histogram\nPlot in a histogram:\n\n\n\n[1] 1.0 1.5 2.0 2.5 3.0 3.5 4.0"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---histogram-1",
+    "href": "Chapter_3.html#distributions---histogram-1",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Histogram",
+    "text": "Distributions - Histogram\nPlot in a histogram:"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---histogram-2",
+    "href": "Chapter_3.html#distributions---histogram-2",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Histogram",
+    "text": "Distributions - Histogram\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nQuestion: What would the height of the second bar from the left be for a relative frequency distribution? (note: current height is 136)"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---histogram-3",
+    "href": "Chapter_3.html#distributions---histogram-3",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Histogram",
+    "text": "Distributions - Histogram\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nQuestion: What would the height of the second bar from the left be for a relative frequency distribution, given that we have 228 fish?"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---histogram-4",
+    "href": "Chapter_3.html#distributions---histogram-4",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Histogram",
+    "text": "Distributions - Histogram\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\[ Area = Proportion \\]\n\\[ Area = Height \\times width \\]\n\\[ Proportion = Height \\times 0.5 \\]\n\\[ 136/228 = Height \\times 0.5 \\]\n\\[ Height = 2\\times 136/228 \\]\n\\[ Height = 1.1929825 \\]"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---histogram-5",
+    "href": "Chapter_3.html#distributions---histogram-5",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Histogram",
+    "text": "Distributions - Histogram\n\n\nQuestion: What happens with smaller bin width (say width of 0.1)?"
+  },
+  {
+    "objectID": "Chapter_3.html#distributions---histogram-6",
+    "href": "Chapter_3.html#distributions---histogram-6",
+    "title": "Descriptive Statistics",
+    "section": "Distributions - Histogram",
+    "text": "Distributions - Histogram\n\n\nQuestion: What happens with smaller bin width (say width of 0.1)?"
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-central-tendency---arithmetic-mean",
+    "href": "Chapter_3.html#measures-of-central-tendency---arithmetic-mean",
+    "title": "Descriptive Statistics",
+    "section": "Measures of central tendency - Arithmetic mean",
+    "text": "Measures of central tendency - Arithmetic mean\n\n\nDefinition: The population mean \\(\\mu\\) is the sum of all the observations in the population divided by \\(N\\), the number of observations in the population (assuming it is finite - for now). \\[\\mu = \\frac{1}{N}\\sum_{i=1}^{N}Y_{i}\\,\\]"
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-central-tendency---arithmetic-mean-1",
+    "href": "Chapter_3.html#measures-of-central-tendency---arithmetic-mean-1",
+    "title": "Descriptive Statistics",
+    "section": "Measures of central tendency - Arithmetic mean",
+    "text": "Measures of central tendency - Arithmetic mean\n\n\nDefinition: The sample mean \\(\\bar{Y}\\) is the sum of all the observations in the sample divided by \\(n\\), the number of sample observations. \\[\\bar{Y} = \\frac{1}{n}\\sum_{i=1}^{n}Y_{i}\\,\\]"
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-central-tendency---arithmetic-mean-2",
+    "href": "Chapter_3.html#measures-of-central-tendency---arithmetic-mean-2",
+    "title": "Descriptive Statistics",
+    "section": "Measures of central tendency - Arithmetic mean",
+    "text": "Measures of central tendency - Arithmetic mean\n\n\nQuestion: Is the population mean \\(\\mu\\) a parameter or an estimate? What about the sample mean?\n\n\n\nNote that every observation has equal weight (i.e. \\(\\frac{1}{n}\\)), so any outliers can strongly affect the mean. It is a very democratic statistic - equal representation!"
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-central-tendency---arithmetic-mean-3",
+    "href": "Chapter_3.html#measures-of-central-tendency---arithmetic-mean-3",
+    "title": "Descriptive Statistics",
+    "section": "Measures of central tendency - Arithmetic mean",
+    "text": "Measures of central tendency - Arithmetic mean"
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-central-tendency---median",
+    "href": "Chapter_3.html#measures-of-central-tendency---median",
+    "title": "Descriptive Statistics",
+    "section": "Measures of central tendency - Median",
+    "text": "Measures of central tendency - Median\n\n\nDefinition: The population median is the middle measurement of the set of all observations in the population (again, assume population finite for now).\n\n\n\n\n\nDefinition: The sample median is the middle measurement of the set of all observations in the sample."
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-central-tendency---median-1",
+    "href": "Chapter_3.html#measures-of-central-tendency---median-1",
+    "title": "Descriptive Statistics",
+    "section": "Measures of central tendency - Median",
+    "text": "Measures of central tendency - Median\nHow do you compute the median? W&S version:\n\nFirst, sort the data from smallest to largest.\nWe then have two conditions:\n\nIf the number of observations is odd, then we have \\[ Median = Y_{(n+1)/2} \\]\nIf the number of observations is even, then we have \\[ Median = \\left[Y_{n/2} + Y_{(n/2)+1}\\right]/2 \\]\n\n\n\nLook at special cases of \\(n=3\\) and \\(n=4\\)!!!"
+  },
+  {
+    "objectID": "Chapter_3.html#mean-vs.-median",
+    "href": "Chapter_3.html#mean-vs.-median",
+    "title": "Descriptive Statistics",
+    "section": "Mean vs. Median",
+    "text": "Mean vs. Median\n\n\n\nThe median is the middle measurement of the distibution (different colors represent the two halves of the distribution). The mean is the center of gravity, the point at which the frequency distribution would be balanced (if observations had weight).\n\n\nNote: The mean and median have the same units as the variable!!!"
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-variability---variance",
+    "href": "Chapter_3.html#measures-of-variability---variance",
+    "title": "Descriptive Statistics",
+    "section": "Measures of variability - Variance",
+    "text": "Measures of variability - Variance\n\n\nDefinition: The population variance \\(\\sigma^{2}\\) is the average of the squared deviations of all observations from the population mean, and assuming a finite population, we have \\[\\sigma^{2} = \\frac{1}{N}\\sum_{i=1}^{N}(Y_{i}-\\mu)^2\\]"
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-variability---variance-1",
+    "href": "Chapter_3.html#measures-of-variability---variance-1",
+    "title": "Descriptive Statistics",
+    "section": "Measures of variability - Variance",
+    "text": "Measures of variability - Variance\n\n\nDefinition: The sample variance \\(s^{2}\\) is the average of the squared deviations from the sample mean, \\[s^{2} = \\frac{1}{n-1}\\sum_{i=1}^{n}(Y_{i}-\\bar{Y})^2\\]\n\n\n\n\n\nQuestion: Why \\(n-1\\)??\n\n\n\n\n\n\nAnswer: Needed to be unbiased estimate!!"
+  },
+  {
+    "objectID": "Chapter_3.html#standard-deviation",
+    "href": "Chapter_3.html#standard-deviation",
+    "title": "Descriptive Statistics",
+    "section": "Standard deviation",
+    "text": "Standard deviation\n\n\nDefinition: The population standard deviation \\(\\sigma\\) is the square root of population variance \\[\\sigma = \\sqrt{\\sigma^{2}}\\]\n\n\n\n\n\nDefinition: The sample standard deviation \\(s\\) is the square root of the sample variance, \\[s = \\sqrt{s^{2}}\\]\n\n\n\n\n\n\nNote #1: \\(s\\) is in general a biased estimator of \\(\\sigma\\). The bias gets smaller as the sample size gets larger.\n\n\n\n\n\n\nNote #2: \\(s\\) and \\(\\sigma\\) have the same units as the random variable!!!"
+  },
+  {
+    "objectID": "Chapter_3.html#standard-deviation-1",
+    "href": "Chapter_3.html#standard-deviation-1",
+    "title": "Descriptive Statistics",
+    "section": "Standard deviation",
+    "text": "Standard deviation\n\n\nNote #3: If the frequency distribution is bell shaped, then about two-thirds (67%) of the observations will lie within one standard deviation of the mean, and 95% of the observations will lie within two standard deviations of the mean."
+  },
+  {
+    "objectID": "Chapter_3.html#standard-deviation-2",
+    "href": "Chapter_3.html#standard-deviation-2",
+    "title": "Descriptive Statistics",
+    "section": "Standard deviation",
+    "text": "Standard deviation\n\n\nNote #3: If the frequency distribution is bell shaped, then about two-thirds (67%) of the observations will lie within one standard deviation of the mean, and 95% of the observations will lie within two standard deviations of the mean."
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-variability---interquartile-range",
+    "href": "Chapter_3.html#measures-of-variability---interquartile-range",
+    "title": "Descriptive Statistics",
+    "section": "Measures of variability - Interquartile range",
+    "text": "Measures of variability - Interquartile range\n\n\nDefinition: The interquartile range \\(IQR\\) is the difference between the third and first quartiles of the data. It is the span of the middle 50% of the data."
+  },
+  {
+    "objectID": "Chapter_3.html#measures-of-variability---interquartile-range-1",
+    "href": "Chapter_3.html#measures-of-variability---interquartile-range-1",
+    "title": "Descriptive Statistics",
+    "section": "Measures of variability - Interquartile range",
+    "text": "Measures of variability - Interquartile range\n\n\nSpiders with huge pedipalps, copulatory organs that make up about 10% of a male’s mass."
+  },
+  {
+    "objectID": "Chapter_3.html#interquartile-range",
+    "href": "Chapter_3.html#interquartile-range",
+    "title": "Descriptive Statistics",
+    "section": "Interquartile range",
+    "text": "Interquartile range\n\n\n\n\n\n\nMiddle bar of box is median\nBottom of box is first quartile\nTop of box is third quartile\nWhiskers extend \\(1.5\\times IQR\\) above and below box\\(^{*}\\)\nData outside whiskers (extreme values) are plotted as dots\n\n\n\n\n\\(^{*}\\) If whisker extends past the max or min of data, then the whisker will be the max or min of the data"
+  },
+  {
+    "objectID": "Chapter_3.html#standard-deviation-or-interquartile-range",
+    "href": "Chapter_3.html#standard-deviation-or-interquartile-range",
+    "title": "Descriptive Statistics",
+    "section": "Standard deviation or interquartile range?",
+    "text": "Standard deviation or interquartile range?\n\n\nHeuristic #1: The location (mean and median) and spread (interquartile range and standard deviation) give similar information when the frequency distribution is symmetric and unimodal (i.e. bell shaped).\n\n\n\n\n\nHeuristic #2: The mean and standard deviation become less informative when the distribution is strongly skewed or there there are extreme observations."
+  },
+  {
+    "objectID": "Chapter_3.html#coefficient-of-variation",
+    "href": "Chapter_3.html#coefficient-of-variation",
+    "title": "Descriptive Statistics",
+    "section": "Coefficient of variation",
+    "text": "Coefficient of variation\nSince in biology many times the standard deviation scales with the mean, it can be more informative to look at the coefficient of variation.\n\n\n\nDefinition: The coefficient of variation (CV) calculates the standard deviation as a percentage of the mean: \\[CV = \\frac{s}{\\bar{Y}}\\times 100\\%\\]\n\n\n\n\nIn other words, the CV answers the question “How much variation is there relative to the mean?”"
+  },
+  {
+    "objectID": "Chapter_3.html#moving-on",
+    "href": "Chapter_3.html#moving-on",
+    "title": "Descriptive Statistics",
+    "section": "Moving on…",
+    "text": "Moving on…\nMake sure you read the book for the following discussions\n\nHow to compute a mean and standard deviation from a frequency table (Why is this important to know?)\nRounding rules for displaying tables and statistics\nEffect of changing measurement scale\nCumulative frequency distributions (we will cover this later as well)\n\n\nMy point here is that you are responsible for all book material, even if we don’t cover it in lecture!"
+  },
+  {
+    "objectID": "Chapter_3.html#describing-data-in-r",
+    "href": "Chapter_3.html#describing-data-in-r",
+    "title": "Descriptive Statistics",
+    "section": "Describing data in R",
+    "text": "Describing data in R\n\n\n\nMeasures\nR commands\n\n\n\n\n\\(\\bar{Y}\\)\nmean\n\n\n\\(s^2\\)\nvar\n\n\n\\(s\\)\nsd\n\n\n\\(IQR\\)\nIQR\\(^*\\)\n\n\nMultiple\nsummary\n\n\n\n\\(^*\\) Note that IQR has different algorithms. To match the algorithm in W&S, you should use IQR(___, type=5). There are different algorithms as there are different ways to calculate quantiles. (for curious souls, see ?quantiles). For the HW, either version is acceptable. Default type in R is type=7."
+  },
+  {
+    "objectID": "Chapter_3.html#describing-data-in-r-1",
+    "href": "Chapter_3.html#describing-data-in-r-1",
+    "title": "Descriptive Statistics",
+    "section": "Describing data in R",
+    "text": "Describing data in R\n\n\n\n\n\nMeasures\nR commands\n\n\n\n\n\\(\\bar{Y}\\)\nmean\n\n\n\\(s^2\\)\nvar\n\n\n\\(s\\)\nsd\n\n\n\\(IQR\\)\nIQR\n\n\nMultiple\nsummary\n\n\n\n\n\n\n    breadth     \n Min.   : 1.00  \n 1st Qu.: 3.00  \n Median : 8.00  \n Mean   :11.88  \n 3rd Qu.:17.00  \n Max.   :62.00  \n\n\nIQR would be \\(17-3 = 14\\)."
+  }
+]

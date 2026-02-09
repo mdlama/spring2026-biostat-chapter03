@@ -1,0 +1,512 @@
+---
+title: "Descriptive Statistics"
+subtitle: "February 9, 2026"
+format:
+  revealjs: 
+    chalkboard: true
+    html-math-method: mathjax
+    slide-number: true
+    scrollable: true
+    css: main.css
+    self-contained-math: true
+    comments:
+      hypothesis: true
+---
+
+## Quote of the day
+
+```{css}
+#| echo: false
+.nomarker li::marker {
+  content: "";
+}
+```
+
+> "While nothing is more uncertain than a single life, nothing is more certain than the average duration of a thousand lives."
+
+<span style="float:right;"> - Elizur Wright</span>
+
+## Distributions
+
+> <p class="definition"><strong>Definition:</strong>The <emph>frequency distribution</emph> of a variable is the number of occurrences of all values of that variable in the data.</p>
+
+. . .
+
+> <p class="definition"><strong>Definition:</strong>The <emph>relative frequency distribution</emph> of a variable is the fraction of occurrences of all values of that variable in the data <emph>or population</emph>.</p>
+
+::: {.incremental}
+ - These definitions apply to both continuous and discrete variables.
+ - Frequency = Number
+ - Relative frequency = Fraction (proportion)
+:::
+
+## Distributions
+
+> <p class="discuss"><strong>Question:</strong>What type of plot represents the frequency (relative frequency) distribution for a discrete variable?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer:</strong>Bar plot</p>
+
+. . .
+
+> <p class="definition"><strong>Definition:</strong> A <emph>bar plot</emph> uses the height of rectangular bars to display the frequency distribution (or relative frequency distribution) of a categorical variable.</p>
+
+* i.e. height of bars = number or proportion
+
+## Distributions - Bar plot
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+![](figures/02_ex_02-A_fmt.jpeg)
+
+:::
+
+::: {.column width="50%"}
+
+![](figures/whitlock_2.2-1.jpg)
+
+<p>Death by tiger</p>
+
+:::
+
+::::
+
+## Distributions - Bar plot
+
+> <p class="discuss"><strong>Question:</strong> What type of plot represents the frequency distribution for a continuous variable?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer:</strong> Histogram (which is still a bar plot, actually)</p>
+
+. . .
+
+> <p class="definition"><strong>Definition:</strong> A <emph>histogram for a frequency distribution</emph> uses the <emph>height</emph> of rectangular bars to display the frequency distribution of a numerical variable.</p>
+
+. . .
+
+> <p class="definition"><strong>Definition:</strong> A <emph>histogram for a relative frequency distribution</emph> uses the <emph>area</emph> of rectangular bars to display the relative frequency distribution of a numerical variable.</p>
+
+## Distributions
+
+*Three different histograms that depict the body mass of 228 female sockeye salmon*
+
+. . .
+
+![](figures/whitlock_2.2-5.jpg)
+
+. . .
+
+> <p class="discuss"><strong>Question:</strong> What's the explanatory and response variable?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer:</strong> Neither</p>
+
+## Distributions
+
+Load and show the data:
+```{r}
+salmonSizeData <- read.csv("http://whitlockschluter.zoology.ubc.ca/wp-content/data/chapter02/chap02f2_5SalmonBodySize.csv")
+head(salmonSizeData)
+```
+
+## Distributions - Histogram
+
+Plot in a histogram:
+
+. . .
+
+```{r histObj}
+#| eval: FALSE
+#| code-line-numbers: "|3"
+histObj <- hist(salmonSizeData$massKg, 
+                right = FALSE, 
+                breaks = seq(1,4,by=0.5), 
+                col = "firebrick")
+```
+
+. . .
+
+```{r}
+seq(1,4,by=0.5)
+```
+
+## Distributions - Histogram
+
+Plot in a histogram:
+```{r ref.label="histObj"}
+#| fig-height: 5
+#| echo: FALSE
+```
+
+## Distributions - Histogram
+
+:::: {.columns}
+
+::: {.column width="60%"}
+
+```{r ref.label="histObj"}
+#| fig-height: 5
+#| echo: FALSE
+```
+
+:::
+
+::: {.column width="40%"}
+
+> <p class="discuss"><strong>Question:</strong> What would the height of the second bar from the left be for a relative frequency distribution? (note: current height is `r histObj$counts[2]`)</p>
+
+:::
+
+::::
+
+## Distributions - Histogram
+
+:::: {.columns}
+
+::: {.column width="60%"}
+
+```{r ref.label="histObj"}
+#| fig-height: 5
+#| echo: FALSE
+```
+
+:::
+
+::: {.column width="40%"}
+
+> <p class="discuss"><strong>Question:</strong> What would the height of the second bar from the left be for a relative frequency distribution, given that we have 228 fish?</p>
+
+:::
+
+::::
+
+## Distributions - Histogram
+
+:::: {.columns}
+
+::: {.column width="40%"}
+
+```{r ref.label="histObj"}
+#| fig-height: 5
+#| echo: FALSE
+```
+
+:::
+
+::: {.column width="60%"}
+
+::: {.incremental .nomarker}
+
+ - $$ Area = Proportion $$
+
+ - $$ Area = Height \times width $$
+
+ - $$ Proportion = Height \times 0.5 $$
+
+ - $$ `r histObj$counts[2]`/228 = Height \times 0.5 $$
+
+ - $$ Height = 2\times `r histObj$counts[2]`/228 $$
+
+ - $$ Height = `r 2*histObj$counts[2]/228` $$
+
+:::
+
+:::
+
+::::
+
+## Distributions - Histogram
+
+> <p class="discuss"><strong>Question:</strong> What happens with smaller bin width (say width of 0.1)?</p>
+
+. . .
+
+```{r histObjSmallBin}
+#| fig-height: 5
+#| eval: FALSE
+#| code-line-numbers: "|3"
+hist(salmonSizeData$massKg, 
+     right = FALSE, 
+     breaks = seq(1,4,by=0.1), 
+     col = "firebrick", 
+     freq=FALSE)
+```
+
+## Distributions - Histogram
+
+> <p class="discuss"><strong>Question:</strong> What happens with smaller bin width (say width of 0.1)?</p>
+
+:::: {.columns}
+
+::: {.column width="50%"}
+<!-- <div style="margin-top:125px"></div> -->
+
+```{r ref.label="histObj"}
+#| fig-height: 5
+#| echo: FALSE
+```
+
+:::
+
+::: {.column width="50%"}
+
+<!-- <div style="margin-top:125px"></div> -->
+
+```{r ref.label="histObjSmallBin"}
+#| fig-height: 5
+#| echo: FALSE
+```
+
+:::
+
+::::
+
+## Measures of central tendency - Arithmetic mean
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>population mean</emph> $\mu$ is the sum of all the observations in the population divided by $N$, the number of observations in the population (assuming it is finite - for now).
+$$\mu = \frac{1}{N}\sum_{i=1}^{N}Y_{i}\,$$</p>
+
+## Measures of central tendency - Arithmetic mean
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>sample mean</emph> $\bar{Y}$ is the sum of all the observations in the sample divided by $n$, the number of sample observations.
+$$\bar{Y} = \frac{1}{n}\sum_{i=1}^{n}Y_{i}\,$$</p>
+
+## Measures of central tendency - Arithmetic mean
+
+> <p class="discuss"><strong>Question:</strong>  Is the population mean $\mu$ a parameter or an estimate?  What about the sample mean?</p>
+
+. . .
+
+Note that every observation has equal weight (i.e. $\frac{1}{n}$), so any outliers can strongly affect the mean.  It is a very democratic statistic - equal representation!
+
+## Measures of central tendency - Arithmetic mean
+
+![](figures/whitlock_3.3-3.jpg)
+
+## Measures of central tendency - Median
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>population median</emph> is the middle measurement of the set of all observations in the population (again, assume population finite for now).</p>
+
+. . .
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>sample median</emph> is the middle measurement of the set of all observations in the sample.</p>
+
+## Measures of central tendency - Median {.smaller}
+
+How do you compute the median?  W&S version:
+
+::: {.incremental}
+- First, sort the data from smallest to largest.
+- We then have two conditions:
+  - If the number of observations is **odd**, then we have 
+    $$ Median = Y_{(n+1)/2} $$
+  - If the number of observations is **even**, then we have
+    $$ Median = \left[Y_{n/2} + Y_{(n/2)+1}\right]/2 $$
+:::
+
+. . .
+
+Look at special cases of $n=3$ and $n=4$!!!
+
+## Mean vs. Median
+
+<center>
+<img src="figures/whitlock_3.3-2.jpg" width="700px">
+</center>
+
+The median is the middle measurement of the distibution (different colors represent the two halves of the distribution). The mean is the center of gravity, the point at which the frequency distribution would be balanced (if observations had weight).
+
+> <p class="discuss"><strong>Note:</strong>  The mean and median have the same units as the variable!!!</p>
+
+## Measures of variability - Variance
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>population variance</emph> $\sigma^{2}$ is the average of the squared deviations of all observations from the population mean, and assuming a finite population, we have
+$$\sigma^{2} = \frac{1}{N}\sum_{i=1}^{N}(Y_{i}-\mu)^2$$</p>
+
+## Measures of variability - Variance
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>sample variance</emph> $s^{2}$ is the average of the squared deviations from the sample mean,
+$$s^{2} = \frac{1}{n-1}\sum_{i=1}^{n}(Y_{i}-\bar{Y})^2$$</p>
+
+. . .
+
+> <p class="discuss"><strong>Question:</strong>  Why $n-1$??</p>
+
+. . .
+
+> <p class="definition"><strong>Answer:</strong>  Needed to be unbiased estimate!!</p>
+
+## Standard deviation {.smaller}
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>population standard deviation</emph> $\sigma$ is the square root of population variance
+$$\sigma = \sqrt{\sigma^{2}}$$</p>
+
+. . .
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>sample standard deviation</emph> $s$ is the square root of the sample variance,
+$$s = \sqrt{s^{2}}$$</p>
+
+. . .
+
+> <p class="discuss"><strong>Note #1:</strong> $s$ is in general a biased estimator of $\sigma$.  The bias gets smaller as the sample size gets larger.</p>
+
+. . .
+
+> <p class="discuss"><strong>Note #2:</strong> $s$ and $\sigma$ have the same units as the random variable!!!</p>
+
+## Standard deviation
+
+> <p class="discuss"><strong>Note #3:</strong> If the frequency distribution is bell shaped, then about two-thirds (67%) of the observations will lie within one standard deviation of the mean, and 95% of the observations will lie within two standard deviations of the mean.</p>
+
+. . .
+
+<center>
+<img src="figures/whitlock_10.3-1.jpg" width="400px">
+</center>
+
+## Standard deviation
+
+> <p class="discuss"><strong>Note #3:</strong> If the frequency distribution is bell shaped, then about two-thirds (67%) of the observations will lie within one standard deviation of the mean, and 95% of the observations will lie within two standard deviations of the mean.</p>
+
+<center>
+<img src="figures/whitlock_10.3-2.jpg" width="400px">
+</center>
+
+## Measures of variability - Interquartile range
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>interquartile range</emph> $IQR$ is the difference between the third and first quartiles of the data. It is the span of the middle 50% of the data.</p>
+
+## Measures of variability - Interquartile range
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+Spiders with huge pedipalps, copulatory organs that make up about 10% of a male's mass.
+![](figures/03_ex_02.jpg)
+
+:::
+
+::: {.column width="50%"}
+
+![](figures/whitlock_3.2-2.jpg)
+
+:::
+
+::::
+
+## Interquartile range {.smaller}
+
+. . .
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+![](figures/whitlock_3.2-2.jpg)
+
+:::
+
+::: {.column width="50%"}
+
+::: {.incremental
+}
+ - Middle bar of box is median
+ - Bottom of box is first quartile
+ - Top of box is third quartile
+ - Whiskers extend $1.5\times IQR$ above and below box$^{*}$
+ - Data outside whiskers (*extreme values*) are plotted as dots
+
+:::
+
+:::
+
+::::
+
+. . .
+
+$^{*}$ If whisker extends past the max or min of data, then the whisker will be the max or min of the data
+
+## Standard deviation or interquartile range?
+
+> <p class="definition"><strong>Heuristic #1:</strong>  The location (mean and median) and spread (interquartile range and standard deviation) give similar information <emph>when the frequency distribution is symmetric and unimodal (i.e. bell shaped).</emph></p>
+
+. . .
+
+> <p class="definition"><strong>Heuristic #2:</strong>  The mean and standard deviation become less informative <emph>when the distribution is strongly skewed or there there are extreme observations.</emph></p>
+
+## Coefficient of variation
+
+Since in biology many times the standard deviation scales with the mean, it can be more informative to look at the *coefficient of variation*.
+
+. . .
+
+> <p class="definition"><strong>Definition:</strong>  The <emph>coefficient of variation (CV)</emph> calculates the standard deviation as a percentage of the mean:
+$$CV = \frac{s}{\bar{Y}}\times 100\%$$</p>
+
+. . .
+
+In other words, the CV answers the question "How much variation is there *relative to the mean*?"
+
+## Moving on...
+
+Make sure you read the book for the following discussions
+
+::: {.incremental}
+ - How to compute a mean and standard deviation from a frequency table (Why is this important to know?) 
+ - Rounding rules for displaying tables and statistics
+ - Effect of changing measurement scale
+ - Cumulative frequency distributions (we will cover this later as well)
+:::
+
+. . .
+
+**My point here is that you are responsible for all book material, even if we don't cover it in lecture!**
+
+## Describing data in R {.smaller}
+
+Measures       | R commands
+-------------- | ----------
+$\bar{Y}$ | `mean`
+$s^2$          | `var`
+$s$            | `sd`
+$IQR$          | `IQR`$^*$
+Multiple       | `summary`
+
+$^*$ Note that `IQR` has different algorithms.  To match the algorithm in W&S, you should use `IQR(___, type=5)`.  There are different algorithms as there are different ways to calculate quantiles. (for curious souls, see `?quantiles`).  For the HW, either version is acceptable.  Default type in R is `type=7`.
+
+## Describing data in R {.smaller}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+Measures       | R commands
+-------------- | ----------
+$\bar{Y}$ | `mean`
+$s^2$          | `var`
+$s$            | `sd`
+$IQR$          | `IQR`
+Multiple       | `summary`
+
+:::
+
+::: {.column width="50%"}
+
+```{r, echo=FALSE}
+mydata <- read.csv("http://whitlockschluter.zoology.ubc.ca/wp-content/data/chapter03/chap03q15DietBreadthElVerde.csv")
+```
+```{r}
+summary(mydata)
+```
+
+`IQR` would be $17-3 = 14$.
+
+:::
+
+::::
